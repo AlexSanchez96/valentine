@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Valentine</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #ffe6e6;
+    color: #333;
+    margin: 0;
+    padding: 60px;
+}
+
+.hidden {
+    display: none;
+}
+
+h1, h2 {
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 14px 26px;
+    margin: 10px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+#yesBtn {
+    background: #ff4d6d;
+    color: white;
+}
+
+#noBtn {
+    background: #ccc;
+    color: #333;
+    position: relative;
+}
+</style>
+</head>
+
+<body>
+
+<div id="main-screen">
+    <h1>Amor: 💘</h1>
+    <h1>¿Quieres ser mi Valentine? 💘</h1>
+    <button id="yesBtn">SÍ ❤️</button>
+    <button id="noBtn">NO 💔</button>
+</div>
+
+<div id="message-screen" class="hidden">
+    <h2>Feliz San Valentín, mi amor 💖</h2>
+    <p>Gracias por elegirnos todos los días,</p>
+    <p>por tu cariño y por hacer mi vida más linda desde que estás en ella.</p>
+    <p>❤️ Sos mi persona favorita y no hay un solo día que no agradezca tenerte a mi lado.</p>
+    <p>Prometo seguir eligiéndote, cuidándote y amándote hoy y siempre.</p>
+    <p><strong>Te amo infinitamente 💕</strong></p>
+</div>
+
+<script>
+const yesBtn = document.getElementById("yesBtn");
+const noBtn = document.getElementById("noBtn");
+const mainScreen = document.getElementById("main-screen");
+const messageScreen = document.getElementById("message-screen");
+
+yesBtn.addEventListener("click", () => {
+    mainScreen.classList.add("hidden");
+    messageScreen.classList.remove("hidden");
+});
+
+noBtn.addEventListener("mouseover", () => {
+    const x = Math.random() * 300 - 150;
+    const y = Math.random() * 300 - 150;
+    noBtn.style.transform = `translate(${x}px, ${y}px)`;
+});
+</script>
+
+</body>
+</html>
